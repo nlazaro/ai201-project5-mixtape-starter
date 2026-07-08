@@ -331,3 +331,9 @@ correctly returns that one song; (4) ran the full `pytest tests/` suite: all 13 
 pass, including both tests that were previously failing for this issue
 (`test_playlist_returns_all_songs`, `test_playlist_returns_songs_in_order`) — no new
 failures introduced anywhere.
+
+----
+
+## Commit history
+
+   ![git log --oneline showing three fix commits](git_screenshot.png)
